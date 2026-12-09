@@ -1,8 +1,12 @@
+<p align="center">
+  <img src="./assets/banner.png" alt="Vinícius Gomes · Desenvolvedor Full Stack Júnior" width="100%"/>
+</p>
+
 <h1 align="center">Olá, eu sou o Vinicius (Vinny) 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack & Solutions Engineer</b> · Gestor de Times & Analista de Negócios<br/>
-  🎓 Cursando Engenharia da Computação · UniNorte (8º período)<br/>
+  <b>Desenvolvedor Full Stack Júnior</b> · Desenvolvimento web e infraestrutura de TI<br/>
+  🎓 Engenharia da Computação · UniNorte (conclusão prevista em 2027)<br/>
   📍 Manaus, Amazonas
 </p>
 
@@ -18,7 +22,7 @@
 
 ## 👨‍💻 Sobre
 
-Sou **Desenvolvedor Full Stack e Solutions Engineer**, também atuo como **Gestor de Times e Analista de Negócios**. Unir tecnologia com visão estratégica de negócio é o que define o meu perfil: traduzo necessidades do negócio em soluções técnicas, lidero pessoas e entrego resultado.
+Sou **Desenvolvedor Full Stack Júnior** e estudante de Engenharia da Computação. Passei 2 anos na equipe de TI de um hospital oncológico (FCECON), cuidando de servidores, virtualização, monitoramento e chamados, e criando ferramentas internas para o setor. Gosto de traduzir necessidades reais em soluções técnicas, do servidor à interface.
 
 Minha base técnica é **React, Node.js e PostgreSQL**, mas vou além do código: crio ferramentas, automatizo fluxos e otimizo processos de TI. Gosto de unir engenharia e resolução de problemas reais.
 
