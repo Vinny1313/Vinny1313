@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.png"/>
-    <img src="./assets/banner.webp" alt="Vinícius Gomes, Desenvolvedor Full Stack. Sistemas web, do banco de dados à tela" width="100%"/>
-  </picture>
+  <img src="./assets/banner.webp" alt="Vinícius Gomes, Desenvolvedor Full Stack. Sistemas web, do banco de dados à tela" width="100%"/>
 </p>
 
 <h1 align="center">Olá, eu sou o Vinícius (Vinny)</h1>
@@ -51,9 +48,6 @@ Passei dois anos na equipe de TI da FCECON, hospital oncológico de Manaus. Lá 
 
 <p align="center">
   <a href="https://landing-vinicius.vercel.app">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/globo.png"/>
-      <img src="./assets/globo.webp" alt="Globo em linhas girando, com um ponto azul em órbita. Abre o meu site" width="100%"/>
-    </picture>
+    <img src="./assets/globo.webp" alt="Globo em linhas girando, com um ponto azul em órbita. Abre o meu site" width="100%"/>
   </a>
 </p>
